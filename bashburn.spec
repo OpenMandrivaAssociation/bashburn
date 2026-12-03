@@ -2,7 +2,7 @@
 
 Name:		bashburn
 Version:	3.1.0
-Release:	2
+Release:	3
 Summary:	Bash script designed to make CD burning
 Source:		%{name}-%{version}.tar.gz
 License:	GPLv2
